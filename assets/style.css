@@ -108,10 +108,10 @@ a { color: inherit; text-decoration: none; }
 }
 .nav-main a:hover,
 .nav-main a:focus-visible { background: #a63d00; color: #fff; }
-.nav-main a[aria-current="page"] {
+.nav-main a[aria-current="page"]:not(:hover, :focus-visible) {
   background: var(--box-hover);
-  font-weight: 700;
 }
+.nav-main a[aria-current="page"] { font-weight: 700; }
 
 .nav-contact {
   display: flex;
