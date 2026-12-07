@@ -107,7 +107,7 @@ a { color: inherit; text-decoration: none; }
   transition: background .2s ease, color .2s ease;
 }
 .nav-main a:hover,
-.nav-main a:focus-visible { background: var(--box-hover); color: #fff; }
+.nav-main a:focus-visible { background: #a63d00; color: #fff; }
 .nav-main a[aria-current="page"] {
   background: var(--box-hover);
   font-weight: 700;
